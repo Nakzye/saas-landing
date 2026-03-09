@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fluxo — Gerencie seu time com IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">⚡ Fluxo</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Preços</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#" class="btn-ghost">Entrar</a>
+        <a href="#" class="btn-primary">Começar grátis →</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+    <div class="mobile-menu hidden" id="mobile-menu">
+      <a href="#features">Features</a>
+      <a href="#pricing">Preços</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn-primary" style="text-align:center">Começar grátis</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">🚀 Novo: IA integrada ao seu workflow</div>
+    <h1 class="hero-title">
+      Gerencie seu time<br /><span class="gradient-text">10x mais rápido</span>
+    </h1>
+    <p class="hero-sub">
+      O Fluxo usa inteligência artificial para automatizar tarefas repetitivas,
+      prever atrasos e manter seu time sempre em sincronia.
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary large">Começar grátis — 14 dias</a>
+      <a href="#" class="btn-outline large">Ver demonstração ▶</a>
+    </div>
+    <p class="hero-note">Sem cartão de crédito. Cancele quando quiser.</p>
+
+    <!-- Dashboard mockup -->
+    <div class="hero-mockup">
+      <div class="mockup-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="mockup-title">Fluxo Dashboard</span>
+      </div>
+      <div class="mockup-body">
+        <div class="mockup-sidebar">
+          <div class="sidebar-item active">📊 Dashboard</div>
+          <div class="sidebar-item">✅ Tarefas</div>
+          <div class="sidebar-item">👥 Time</div>
+          <div class="sidebar-item">🤖 IA Insights</div>
+          <div class="sidebar-item">⚙️ Config</div>
+        </div>
+        <div class="mockup-content">
+          <div class="stat-cards">
+            <div class="stat-card"><span class="stat-num" data-target="94">0</span><span>% conclusão</span></div>
+            <div class="stat-card"><span class="stat-num" data-target="12">0</span><span>tarefas hoje</span></div>
+            <div class="stat-card"><span class="stat-num" data-target="3">0</span><span>pendências</span></div>
+          </div>
+          <div class="task-list-mock">
+            <div class="task-mock done">✓ Revisar PR de autenticação</div>
+            <div class="task-mock done">✓ Deploy do ambiente de staging</div>
+            <div class="task-mock active">⚡ Integração com API de pagamento</div>
+            <div class="task-mock">○ Documentar endpoints REST</div>
+            <div class="task-mock">○ Code review — módulo de relatórios</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-logos">
+      <p>Usado por times em empresas como</p>
+      <div class="logos-row">
+        <span>Nubank</span><span>iFood</span><span>Totvs</span><span>Movile</span><span>RD Station</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-label">// features</div>
+    <h2 class="section-title">Tudo que seu time precisa</h2>
+    <p class="section-sub">Do planejamento ao deploy, o Fluxo cobre cada etapa do seu processo.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3>IA Preditiva</h3>
+        <p>Nossa IA analisa o histórico do time e prevê gargalos antes que eles aconteçam. Sugere redistribuição de tarefas automaticamente.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Automações</h3>
+        <p>Crie regras de automação sem código. Quando tarefa X for concluída, mova para Y e notifique Z. Simples assim.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Analytics em tempo real</h3>
+        <p>Dashboards personalizáveis com métricas de produtividade, velocidade do time e previsão de entregas.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔗</div>
+        <h3>Integrações nativas</h3>
+        <p>Conecte com GitHub, Slack, Jira, Notion e mais de 50 ferramentas que você já usa. Setup em minutos.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Segurança enterprise</h3>
+        <p>SSO, 2FA, auditoria completa e conformidade com LGPD/GDPR. Seus dados ficam onde devem ficar: com você.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>Times remotos</h3>
+        <p>Fusos horários, async-first, check-ins automáticos. O Fluxo foi construído para times distribuídos no mundo todo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="testimonials">
+    <div class="section-label">// depoimentos</div>
+    <h2 class="section-title">Times que amam o Fluxo</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p class="testimonial-text">"Reduzimos o tempo de planejamento de sprint em 70%. A IA do Fluxo percebe padrões que a gente nunca ia ver manualmente."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MR</div>
+          <div><strong>Marina R.</strong><span>Engineering Manager · Nubank</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">"Setup em menos de 1 hora e o time adotou sem resistência. As automações economizam pelo menos 3 horas por semana para cada dev."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">CS</div>
+          <div><strong>Carlos S.</strong><span>CTO · Startup Fintech</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">"O painel de analytics nos deu visibilidade total. Agora conseguimos prever entregas com muito mais precisão para os stakeholders."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AL</div>
+          <div><strong>Ana L.</strong><span>Product Manager · iFood</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-label">// preços</div>
+    <h2 class="section-title">Plano simples, sem surpresas</h2>
+    <div class="pricing-toggle">
+      <span class="toggle-label" id="toggle-label-monthly" style="color:white">Mensal</span>
+      <label class="switch">
+        <input type="checkbox" id="billing-toggle" />
+        <span class="slider"></span>
+      </label>
+      <span class="toggle-label" id="toggle-label-annual">Anual <span class="save-badge">-20%</span></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p class="price-sub">Para times pequenos</p>
+        <div class="price-amount"><span class="price-currency">R$</span><span class="price-value" data-monthly="79" data-annual="63">79</span><span>/mês</span></div>
+        <ul class="price-features">
+          <li>✓ Até 5 usuários</li>
+          <li>✓ 10 projetos</li>
+          <li>✓ Automações básicas</li>
+          <li>✓ Suporte via chat</li>
+          <li class="off">✗ IA Preditiva</li>
+          <li class="off">✗ Analytics avançado</li>
+        </ul>
+        <a href="#" class="btn-outline full">Começar grátis</a>
+      </div>
+      <div class="price-card featured">
+        <div class="popular-badge">Mais popular</div>
+        <h3>Pro</h3>
+        <p class="price-sub">Para times em crescimento</p>
+        <div class="price-amount"><span class="price-currency">R$</span><span class="price-value" data-monthly="199" data-annual="159">199</span><span>/mês</span></div>
+        <ul class="price-features">
+          <li>✓ Até 25 usuários</li>
+          <li>✓ Projetos ilimitados</li>
+          <li>✓ Automações avançadas</li>
+          <li>✓ 🤖 IA Preditiva</li>
+          <li>✓ Analytics completo</li>
+          <li>✓ Suporte prioritário</li>
+        </ul>
+        <a href="#" class="btn-primary full">Começar grátis</a>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <p class="price-sub">Para grandes organizações</p>
+        <div class="price-amount" style="font-size:1.4rem;padding:20px 0">Sob consulta</div>
+        <ul class="price-features">
+          <li>✓ Usuários ilimitados</li>
+          <li>✓ SSO / SAML</li>
+          <li>✓ SLA garantido</li>
+          <li>✓ Onboarding dedicado</li>
+          <li>✓ Compliance LGPD</li>
+          <li>✓ Deploy on-premise</li>
+        </ul>
+        <a href="#" class="btn-outline full">Falar com vendas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-label">// faq</div>
+    <h2 class="section-title">Perguntas frequentes</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Preciso de cartão de crédito para o trial? <span class="faq-arrow">▾</span></button>
+        <div class="faq-a">Não. O trial de 14 dias é completamente gratuito e sem necessidade de cartão. Você só adiciona uma forma de pagamento se decidir continuar.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Posso migrar do Jira para o Fluxo? <span class="faq-arrow">▾</span></button>
+        <div class="faq-a">Sim! Temos um importador nativo para Jira, Trello, Asana e Notion. A migração completa leva menos de 30 minutos.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como funciona a IA preditiva? <span class="faq-arrow">▾</span></button>
+        <div class="faq-a">A IA analisa o histórico de velocidade do time, complexidade das tarefas e calendário para prever atrasos com até 2 semanas de antecedência. Ela aprende continuamente com os dados do seu time.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Meus dados ficam seguros? <span class="faq-arrow">▾</span></button>
+        <div class="faq-a">Absolutamente. Usamos criptografia AES-256 em repouso e TLS 1.3 em trânsito. Somos conformes com LGPD e GDPR. Seus dados nunca são usados para treinar modelos de IA de terceiros.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <h2>Pronto para acelerar seu time?</h2>
+    <p>Comece grátis hoje. Sem burocracia, sem cartão de crédito.</p>
+    <a href="#" class="btn-primary large">Criar conta gratuita →</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">⚡ Fluxo</a>
+        <p>Gestão inteligente para times modernos.</p>
+      </div>
+      <div class="footer-links">
+        <div><strong>Produto</strong><a href="#">Features</a><a href="#">Preços</a><a href="#">Changelog</a></div>
+        <div><strong>Empresa</strong><a href="#">Sobre</a><a href="#">Blog</a><a href="#">Carreiras</a></div>
+        <div><strong>Suporte</strong><a href="#">Docs</a><a href="#">Status</a><a href="#">Contato</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Fluxo. Desenvolvido por Kumakura Bruno.</p>
+      <p>Feito com HTML, CSS e JavaScript puro.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
